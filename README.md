@@ -1,2 +1,7 @@
-# my-first-project_01-135262-020
-My first Github repository
+# My First Project
+## About
+This is my first GitHub repository created in ICT Lab.
+## Student Info
+- Name: haya sami
+- Program: BSIT
+- Date: 10Dec.,2026
